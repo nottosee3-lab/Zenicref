@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZENIC | Luxury Redefined</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#070707;
+    color:white;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    backdrop-filter:blur(15px);
+    background:rgba(0,0,0,.45);
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-family:'Cinzel',serif;
+    font-size:34px;
+    color:#D4AF37;
+    letter-spacing:4px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:35px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#D4AF37;
+}
+
+.btn{
+    background:#D4AF37;
+    color:black;
+    padding:14px 30px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h3{
+    color:#D4AF37;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:80px;
+    margin-bottom:25px;
+    font-family:'Cinzel',serif;
+}
+
+.hero p{
+    width:70%;
+    margin:auto;
+    font-size:19px;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+section{
+    padding:100px 8%;
+}
+
+.title{
+    text-align:center;
+    color:#D4AF37;
+    font-size:42px;
+    margin-bottom:60px;
+    font-family:'Cinzel',serif;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:#111;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(212,175,55,.45);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card h2{
+    margin:25px;
+    color:#D4AF37;
+}
+
+.card p{
+    margin:0 25px 25px;
+    color:#ddd;
+}
+
+.card a{
+    display:inline-block;
+    margin:0 25px 30px;
+    color:#D4AF37;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.about{
+    background:#111;
+    text-align:center;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    line-height:2;
+    color:#ddd;
+    font-size:18px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    text-align:center;
+}
+
+.stat{
+    background:#111;
+    padding:40px;
+    border-radius:20px;
+}
+
+.stat h2{
+    color:#D4AF37;
+    font-size:48px;
+}
+
+.stat p{
+    margin-top:15px;
+}
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+ZENIC
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Models</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+<a href="#" class="btn">Reserve</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h3>Luxury Beyond Imagination</h3>
+
+<h1>ZENIC</h1>
+
+<p>
+Experience the future of handcrafted luxury automobiles where timeless elegance meets breathtaking performance. Every ZENIC is engineered for those who demand nothing less than perfection.
+</p>
+
+<a href="#" class="btn">Explore Collection</a>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h1 class="title">The Art of Excellence</h1>
+
+<p>
+At ZENIC, every vehicle is designed with uncompromising attention to detail. Inspired by aviation, motorsport, and timeless craftsmanship, our automobiles blend advanced engineering with handcrafted interiors to create a driving experience unlike any other.
+</p>
+
+</section>
+
+<section>
+
+<h1 class="title">Featured Collection</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=80">
+
+<h2>ZENIC Aurora</h2>
+
+<p>
+620 HP Twin Turbo V8<br>
+0-100 km/h in 3.1 sec<br>
+Top Speed 332 km/h
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1000&q=80">
+
+<h2>ZENIC Phantom X</h2>
+
+<p>
+Luxury Hybrid Sedan<br>
+AI Assisted Driving<br>
+Ultra Premium Interior
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1000&q=80">
+
+<h2>ZENIC Titan GT</h2>
+
+<p>
+980 HP Hypercar<br>
+Carbon Fibre Chassis<br>
+0-100 km/h in 2.6 sec
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">ZENIC Worldwide</h1>
+
+<div class="stats">
+
+<div class="stat">
+<h2>185+</h2>
+<p>Luxury Dealerships</p>
+</div>
+
+<div class="stat">
+<h2>72</h2>
+<p>Countries</p>
+</div>
+
+<div class="stat">
+<h2>520K</h2>
+<p>Elite Owners</p>
+</div>
+
+<div class="stat">
+<h2>99%</h2>
+<p>Customer Satisfaction</p>
+</div>
+
+</div>
+
+</section>
+<section>
+
+<h1 class="title">Design Philosophy</h1>
+
+<div class="about">
+
+<p>
+
+At ZENIC, every curve is sculpted with purpose. Inspired by modern architecture,
+aerodynamics, and precision engineering, our designers create vehicles that are
+both breathtaking and functional.
+
+Every surface reflects our commitment to elegance, innovation, and timeless luxury.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">Luxury Features</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>⚡ Electric Performance</h2>
+
+<p>
+
+950 Horsepower
+
+820 km Driving Range
+
+Ultra-fast Charging
+
+Instant Torque
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🛡 Intelligent Safety</h2>
+
+<p>
+
+360° Camera
+
+AI Driver Assistance
+
+Automatic Emergency Braking
+
+Adaptive Cruise Control
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💎 Handcrafted Interior</h2>
+
+<p>
+
+Premium Leather
+
+Ambient Lighting
+
+Crystal Controls
+
+Panoramic Glass Roof
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">Latest News</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>ZENIC XEV Launch</h2>
+
+<p>
+
+The world's newest luxury electric coupe SUV is now available for reservation.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>ZENIC Design Award</h2>
+
+<p>
+
+Winner of the 2026 International Luxury Automotive Design Award.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Global Expansion</h2>
+
+<p>
+
+ZENIC dealerships are now open in over 70 countries worldwide.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">Join The ZENIC Family</h1>
+
+<div class="about">
+
+<p>
+
+Become one of the world's most exclusive automotive owners and receive invitations
+to private events, exclusive launches, and luxury experiences.
+
+</p>
+
+<br>
+
+<a href="#" class="btn">Reserve Yours Today</a>
+
+</div>
+
+</section>
+
+<footer style="background:#000;padding:60px;text-align:center;">
+
+<h2 style="color:#D4AF37;font-family:Cinzel,serif;letter-spacing:3px;">
+ZENIC
+</h2>
+
+<br>
+
+<p>
+
+Luxury • Innovation • Performance
+
+</p>
+
+<br>
+
+<p>
+
+Email:
+info@zenicmotors.com
+
+</p>
+
+<br>
+
+<p>
+
+Phone:
++91 99999 99999
+
+</p>
+
+<br>
+
+<p>
+
+© 2026 ZENIC Luxury Motors
+
+All Rights Reserved
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
